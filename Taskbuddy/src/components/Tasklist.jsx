@@ -1,23 +1,34 @@
-import React from 'react'
+import React from 'react';
 
-export default function Tasklist({ tasks }, { updatetask} , {deletetask }) {
+export default function Tasklist({ tasks, updateTask, deleteTask }) {
+  const toggleComplete = (index) => {
+    const updatedTask = { ...tasks[index], completed: !tasks[index].completed };
+    updateTask(updatedTask, index);
+  };
+
   return (
-    <div>
+    <div className='task-list'>
       <ul>
         {tasks.map((task, index) => (
-          <li >
+          <li key={index} className={task.completed ? 'completed' : ''}>
             <div>
-              {task.text}
-              <small> [{task.priority}]</small>
-              <small> ({task.category})</small>
+              <span>
+                
+              
+                {task.text}
+              </span>
+              <small> ({task.priority}, {task.category})</small>
             </div>
+
             <div>
-              <button>Complete</button>
-              <button>Delete</button>
+              <button onClick={() => toggleComplete(index)}>
+                {task.completed ? 'Undo' : 'Complete'}
+              </button>
+              <button onClick={() => deleteTask(index)}>Delete</button>
             </div>
           </li>
         ))}
       </ul>
     </div>
-  )
+  );
 }

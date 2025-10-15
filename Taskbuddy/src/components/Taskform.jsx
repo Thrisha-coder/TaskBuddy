@@ -14,7 +14,7 @@ export default function Taskform({ addTask }) {
   };
 
   return (
-    <form onSubmit={handleSubmit} id="task-form">
+    <form onSubmit={handleSubmit} className="task-form">
       <div id="inp">
         <input
           type="text"
