@@ -2,6 +2,8 @@
 
 * {
   box-sizing: border-box;
+  background-color: peachpuff;
+  border-radius: 30px;
 }
 
 html, body {
@@ -83,40 +85,48 @@ header p {
   list-style: none;
   padding: 0;
   margin: 16px 0;
+    max-height: 300px;
+    overflow-y: auto;
+
 }
 
 .task-list li {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 8px;
-  padding: 12px;
-  border: 1px solid #eeeeee;
-  border-radius: 8px;
-  background: #ffffff;
+  gap: 8px ;
+  padding: 10px;
+  border: 3px solid palevioletred;
+  border-radius: 80px;
+  margin-bottom: 8px;
+  background: powderblue;
+  font-size: 16px;
+  
 }
 
 .task-list li.completed {
   text-decoration: line-through;
   opacity: 0.7;
+  background-color: greenyellow;
 }
 
 .task-list button {
-  background: none;
-  border: 0;
-  color: #047857;
+  background: peru;
+  border: 10;
+  color: black;
   cursor: pointer;
   padding: 6px 8px;
-  border-radius: 6px;
+  border-radius: 4px;
 }
 
 .progress-tracker {
   margin-top: 16px;
+  border-radius: 12px;
 }
 
 .progress-bar {
-  height: 8px;
-  background: #eeeeee;
+  height: 10px;
+  background: white;
   border-radius: 999px;
   overflow: hidden;
 }
@@ -129,7 +139,7 @@ header p {
 .clear-btn {
   margin-top: 16px;
   background: #dc2626;
-  color: #ffffff;
+  color: black;
   border: 0;
   padding: 10px 14px;
   border-radius: 6px;

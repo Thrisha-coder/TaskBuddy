@@ -13,8 +13,6 @@ export default function Tasklist({ tasks, updateTask, deleteTask }) {
           <li key={index} className={task.completed ? 'completed' : ''}>
             <div>
               <span>
-                
-              
                 {task.text}
               </span>
               <small> ({task.priority}, {task.category})</small>

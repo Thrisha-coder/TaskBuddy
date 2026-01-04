@@ -38,8 +38,9 @@ export default function Taskform({ addTask }) {
           <option value="personal">Personal</option>
         </select>
       </div>
+      
 
-      <h1>{task} {priority} {category}</h1>
+      {/* <h1>{task} {priority} {category}</h1> */}
     </form>
   );
 }
